@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Arquitecturas de la Antigüedad · Redirigiendo...</title>
+    <script>
+      // GitHub Pages SPA deep-link bridge for QR codes (/estructura/id_XX -> /#estructura/id_XX)
+      (function () {
+        var path = window.location.pathname;
+        var match = path.match(/\/(estructura\/[a-z0-9_]+|bloque\/[a-z0-9_-]+|videos|reto|info)\/?$/i);
+        if (match) {
+          var base = path.slice(0, match.index) || "/";
+          if (!base.endsWith("/")) base += "/";
+          window.location.replace(window.location.origin + base + "#" + match[1]);
+        } else {
+          window.location.replace("./");
+        }
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
