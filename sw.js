@@ -1,4 +1,4 @@
-const CACHE_NAME = "arq-antiguedad-v5-ghpages";
+const CACHE_NAME = "arq-antiguedad-v6-heritage";
 const CORE_ASSETS = [
   "./",
   "./index.html",
