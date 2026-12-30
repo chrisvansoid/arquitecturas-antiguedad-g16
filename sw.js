@@ -1,4 +1,4 @@
-const CACHE_NAME = "arq-antiguedad-v7-arcore";
+const CACHE_NAME = "arq-antiguedad-v8-qrcodes";
 const CORE_ASSETS = [
   "./",
   "./index.html",
